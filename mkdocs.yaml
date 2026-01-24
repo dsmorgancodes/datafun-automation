@@ -9,9 +9,9 @@
 # WHY: This data file provides the site structure and settings
 
 site_name: "Project Documentation"
-#TODO: Change to your GitHub Pages URL.
+#DONE: Change to your GitHub Pages URL.
 site_url: https://dsmorgancodes.github.io/datafun-automation/
-#TODO: Change to your GitHub repository URL.
+#DONE: Change to your GitHub repository URL.
 repo_url: https://github.com/dsmorgancodes/datafun-automation
 site_description: Project documentation.
 docs_dir: docs
@@ -19,7 +19,7 @@ site_dir: site
 extra:
   social:
     - icon: fontawesome/brands/github
-      #TODO: Change to your GitHub repository URL.
+      #DONE: Change to your GitHub repository URL.
       link: https://github.com/dsmorgancodes/datafun-automation
 
 # WHY: Material theme is industry standard, well-documented
